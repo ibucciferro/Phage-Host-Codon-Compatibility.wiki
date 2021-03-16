@@ -7,4 +7,4 @@ Week | Expected Progress | Eli | Isabella | Feras
 4/5 | Repo Check | 
 4/12 | Progress Presentation 2 / Rough Draft App Notes | 
 4/19 | Repo Check 3 | 
-4/26 | 
+4/26 | Final Presentation | 
